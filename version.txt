@@ -1,2 +1,2 @@
-1.1
+1.2
 https://github.com/ahlawy8880/SM-T509-FlashTool/releases/download/latest/SM-T509-Flash-Tool-.exe
